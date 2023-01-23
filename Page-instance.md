@@ -98,6 +98,6 @@ Promise page.setupStudio: Promise ()
 Promise page.setupGoogle: Promise ()
 ```
 
-You can learn more about how to use a studio context here: 
-You can learn more about how to use a watcher context here: 
-You can learn more about how to use a google context here: 
+You can learn more about how to use a studio context here: https://github.com/JijaProGamer/youtube-selfbot-api/wiki/Studio-context
+You can learn more about how to use a watcher context here: https://github.com/JijaProGamer/youtube-selfbot-api/wiki/Watcher-context
+You can learn more about how to use a google context here: https://github.com/JijaProGamer/youtube-selfbot-api/wiki/Google-context
