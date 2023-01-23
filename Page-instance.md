@@ -56,6 +56,31 @@ options = {
 // create a "newVideoContext" event by calling browser.on("newVideoContext", your_function)
 // The arguments when calling the event are: (page_id, method_used, video_id)
 
+// It will also populate the page.videoInfo object with a object looking like this:
+
+page.videoInfo = {
+  viewCount: Integer, // The view count of the video
+  duration: Float, // duration in seconds, Infinity if its a livestream
+  uploadDate: Date, // a Date object of when the video got published
+  url: String, // the url of the video
+  isShort: Boolean, // Whatever if a video is a short or not
+  isLive: Boolean, // Whatever if a video is a livestream or not
+  title: String, // The title of the video
+  unlisted: Boolean, // whatever if the video is unlisted or not
+  id: String, // the id of the video
+  format: {
+    resolution: String, // Resolution of the video (144p, 240p, etc)
+    quality: String, // The quality of the video (tiny/144p, hd1080, hd720, etc)
+    fps: Integer, // The FPS of the video (Default 30 or 15)
+    width: Integer, // The width of the video (Default 256)
+    height: Integer, // The height of the video (Default 144)
+    aspect_ratio: Float, // the aspect ratio of the video (1.77, 1, 2.11, etc)
+    size: Float, // The size of the full video at lowest quality in megabits
+    mbps: Float, // How many megabits its using per second at lowest quality
+    mbpm: Float, // How many megabits its using per minute at lowest quality
+  }
+}
+
 Promise page.gotoVideo: Promise (methods, id, options)
 ```
 
