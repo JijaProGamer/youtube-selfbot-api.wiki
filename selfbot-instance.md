@@ -28,4 +28,4 @@ bot.launch: Promise ()
 bot.connect: Promise ()
 ```
 
-You can learn more about how to use the browsers here: 
+You can learn more about how to use the browsers here: https://github.com/JijaProGamer/youtube-selfbot-api/wiki/Browser-instance
