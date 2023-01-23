@@ -1,6 +1,8 @@
 # Topics
  * [Proxies](https://github.com/JijaProGamer/youtube-selfbot-api/wiki/Proxies)
  * [Setting up the API](https://github.com/JijaProGamer/youtube-selfbot-api/wiki/Setting-up)
+ * [browser API](https://github.com/JijaProGamer/youtube-selfbot-api/wiki/Browser-instance)
+ * [page API](https://github.com/JijaProGamer/youtube-selfbot-api/wiki/Page-instance)
 
 # Supporting me
 
