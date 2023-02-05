@@ -1,5 +1,7 @@
 # Functions that require no google authentication
 
+Whenever a livestream is being played and it finishes, browser.emit("livestream_ended") will be called.
+
 ```ts
 // Returns the supported resolutions
 // NOTE: Short videos will return a blank array
