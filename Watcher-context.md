@@ -1,6 +1,10 @@
 # Functions that require no google authentication
 
-Whenever a livestream is being played and it finishes, browser.emit("livestream_ended") will be called.
+Whenever a video state is changed, browser.emit("videoStateChanged", lastState, newState) will be called.
+If it wasn't fired before, lastState will be undefined.
+newState could be: PLAYING, PAUSED, FINISHED or BUFFERING
+
+This event is mostly used to see if a video/livestream finished.
 
 ```ts
 // Returns the supported resolutions
