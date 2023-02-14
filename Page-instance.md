@@ -47,7 +47,7 @@ Promise page.setCookies (cookies: Array)
 // options is an optional argument only applied for search, subscribers and suggested methods
 
 options = {
-  videoInfo: "what to type when searching for the video", // This should not be the exact title of the video
+  title: "what to type when searching for the video", // This should not be the exact title of the video
   scroll: 10, // How many seconds to scroll before trying to the next method
   forceFind: true, // Changes all the URLs in the page to the video URL. Youtube may fix this in the future.
 }
