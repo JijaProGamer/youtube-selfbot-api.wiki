@@ -23,6 +23,13 @@ browser.emit (name: string, ...arguments)
 ```
 
 ```ts
+// Clears the cookies and localStorage for youtube and google
+// to prevent tracking between workers
+
+browser.clearStorage: Promise ()
+```
+
+```ts
 // Launches a new page
 
 browser.newPage: Promise ()
