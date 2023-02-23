@@ -31,7 +31,7 @@ Promise page.getFormattedCookies()
 // Sets the cookies in the page.
 // The argument given is the result of getCookies or getFormattedCookies
 
-Promise page.setCookies (cookies: Array)
+Promise page.setCookies (cookies: Array | String)
 ```
 
 ```ts
@@ -46,10 +46,24 @@ Promise page.setCookies (cookies: Array)
 // id is the id of the video
 // options is an optional argument only applied for search, subscribers and suggested methods
 
+
+// title is only applicable for search (optional)
+// scroll is applicable for everything except direct, it means how many seconds to scroll before switching search method (optional)
+// forceFind is applicable for everything except direct, it will change every url of every video of that search query
+// to the search video url. It works for now, but youtube may fix this at any time. (optional)
+// filters is only applicable to search. All filters are optional.
+
 options = {
   title: "what to type when searching for the video", // This should not be the exact title of the video
   scroll: 10, // How many seconds to scroll before trying to the next method
   forceFind: true, // Changes all the URLs in the page to the video URL. Youtube may fix this in the future.
+  filters: {
+    upload_date: "last_hour" | "today" | "this_week" | "this_month" | "this_month", // When was the video released
+    type: "video" | "channel" | "playlist" | "movie", // Search type (Only video functional)
+    duration: "under_4" | "4-20" | "over_20", // In minutes
+    sort_by: "relevance" | "upload_date" | "view_count" | "rating",
+    features: ["live", "4k", "hd", "subtitles/CC", "creative_commons", "360", "vr180", "3d", "hdr", "location", "purchased"],
+  }
 }
 
 // After successfully going to a video, the "newVideoContext" event will be called
